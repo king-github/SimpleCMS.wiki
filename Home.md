@@ -1,6 +1,6 @@
 ### A few screenshots of Simple CMS
 
-Front layout is made in CSS, HTML5 and VanillaJS as a RWD (are optimized for a wide range of devices).
+Front layout use CSS, HTML5 and VanillaJS as a RWD (are optimized for a wide range of devices).
 
 ![Front page](https://user-images.githubusercontent.com/10220195/53108245-fbc4de00-3536-11e9-9e9d-daaa0dc86a18.png)
 
